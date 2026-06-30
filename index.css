@@ -1,0 +1,8 @@
+#button {
+    position: absolute;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.0005s ease; /* Adds a smooth teleport effect */
+    
+}
